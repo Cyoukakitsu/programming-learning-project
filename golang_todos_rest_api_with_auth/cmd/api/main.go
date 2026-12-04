@@ -1,4 +1,4 @@
-package mian
+package main
 
 func main() {
 	println("Hello, World!")
