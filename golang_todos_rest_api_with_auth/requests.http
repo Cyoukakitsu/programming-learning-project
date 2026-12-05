@@ -1,0 +1,7 @@
+# 需要 VS Code 插件 REST Client (humao.rest-client)
+# 先运行 air，然后点击每个请求上方的 "Send Request"
+
+@baseUrl = http://localhost:3000
+
+### 首页
+GET {{baseUrl}}/

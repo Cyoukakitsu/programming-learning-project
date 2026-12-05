@@ -1,5 +1,19 @@
 package main
 
+import (
+	"github.com/gin-gonic/gin"
+)
+
 func main() {
-	println("Hello, World!")
+	var router *gin.Engine = gin.Default()
+	router.SetTrustedProxies(nil)
+	router.GET("/", func(c *gin.Context) {
+		// map[stirng] interface{}
+		//map[string]any{}
+		c.JSON(200, gin.H{
+			"message": "Welcome to the Todos API！“#”",
+			"status":  "success",
+		})
+	})
+	router.Run(":3000")
 }

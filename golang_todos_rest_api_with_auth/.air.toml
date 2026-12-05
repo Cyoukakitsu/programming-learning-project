@@ -1,0 +1,4 @@
+# main.go 在 cmd/api 下，air 默认只编译根目录，所以要指定
+[build]
+  cmd = "go build -o ./tmp/main ./cmd/api"
+  bin = "./tmp/main"
